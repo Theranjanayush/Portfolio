@@ -67,13 +67,13 @@ export const About = () => {
           </span>
           <h2 className="mt-6 text-4xl md:text-5xl font-bold leading-tight animate-fade-in animation-delay-100">
             I build useful digital products with
-            <span className="font-serif italic font-normal text-primary">
+            <span className="font-serif italic font-normal text-primary text-blue-400">
               {" "}
               clarity and care.
             </span>
           </h2>
           <p className="mt-5 text-muted-foreground text-lg animate-fade-in animation-delay-200">
-            A Computer Science student and software engineer who enjoys the full
+            A Information Technology student and software engineer who enjoys the full
             journey: shaping interfaces, wiring backend systems, and solving the
             hard little problems that make products feel reliable.
           </p>
@@ -93,8 +93,8 @@ export const About = () => {
 
             <div className="space-y-5 text-muted-foreground leading-relaxed">
               <p>
-                I'm Ayush Ranjan, a passionate Software Engineer and Computer
-                Science student with a strong interest in building scalable web
+                I'm Ayush Ranjan, a passionate Software Engineer and Information
+                Technology student with a strong interest in building scalable web
                 applications and solving real-world problems through technology.
                 My journey began with curiosity about how websites and software
                 work, and it has grown into a deep commitment to full-stack
