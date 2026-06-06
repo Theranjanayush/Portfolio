@@ -15,7 +15,12 @@ import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const skills = [
   {
-    label: "React",
+    label:"Next.js",
+    src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+    lightTile: true,
+  },
+  {
+    label: "React.js",
     src: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
   },
   {
@@ -81,6 +86,7 @@ const coreSubjects = [
 
 const impactStats = [
   { value: "Full-stack", label: "engineering" },
+  {value:"Next.js", label:"specialist"},
   { value: "React", label: "specialist" },
   { value: "DSA", label: "problem solving" },
 ];
@@ -107,21 +113,21 @@ export const Hero = () => {
       <div className="container mx-auto px-6 pt-32 pb-20 relative z-10">
         <div className="grid lg:grid-cols-[1.05fr_0.95fr] gap-14 xl:gap-20 items-center">
           <div className="space-y-8">
-            <div className="animate-fade-in">
+            {/* <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
                 Software Engineer | Full-stack Developer
               </span>
-            </div>
+            </div> */}
 
             <div className="space-y-8">
               {/* Status Badge */}
-              {/* <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/20 bg-primary/10 backdrop-blur-sm animate-fade-in">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/20 bg-primary/10 backdrop-blur-sm animate-fade-in">
                 <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
                 <span className="text-sm font-medium text-primary">
                   Software Engineer • Full-Stack Developer
                 </span>
-              </div> */}
+              </div>
 
               {/* Hero Heading */}
               <h1 className="animate-fade-in animation-delay-100">
@@ -151,7 +157,7 @@ export const Hero = () => {
 
               {/* CTA Highlights */}
               <div className="flex flex-wrap gap-3 animate-fade-in animation-delay-300">
-                {[
+                {["Next.js",
                   "React",
                   "Node.js",
                   "Express.js",

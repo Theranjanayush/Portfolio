@@ -21,15 +21,14 @@ const experiences = [
     ],
     current: true,
   },
-  // {
-  //   period: "2020 — 2022",
-  //   role: "Frontend Engineer",
-  //   company: "Digital Solutions Co.",
-  //   description:
-  //     "Built and maintained multiple React applications for enterprise clients. Introduced automated testing practices that improved code coverage to 85%.",
-  //   technologies: ["React", "Redux", "Jest", "Cypress"],
-  //   current: false,
-  // },
+  {
+    period: "May 2026 — Present",
+    role: "Full Stack Engineer",
+    company: "Graho",
+    description:"Adding features to the Graho platform, genrating daily kundli reports using llm integration, and optimizing the user experience based on feedback and analytics.",
+    technologies: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB"],
+    current: true,
+  },
   // {
   //   period: "2019 — 2020",
   //   role: "Junior Developer",
